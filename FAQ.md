@@ -21,4 +21,4 @@
 * What is the _motif score_ that MAGGIE uses for computation?
 
 * How much time/memory does it take to run MAGGIE?
-> It takes about 1 hour and 1GB RAM on my 2.8GHz Macbook Pro to run MAGGIE on 10,000 pairs of input sequences using ~1,000 PWMs from 2020 JASPAR core vertebrates. The time and memory complexity are both linear in the number of samples and the number of motifs.
+> It takes about 1 hour and 100MB RAM on a single core of my 2.8GHz Macbook Pro to run MAGGIE on 10,000 pairs of 200-bp input sequences using ~1,000 PWMs from 2020 JASPAR core vertebrates. The time and memory complexity are both linear in the size of samples (both the number and the length of sequences) and the number of motifs. The majority of the running time is spent on motif score computation. It is highly recommended to compute motif scores in parallel using "-p #core" flag.
