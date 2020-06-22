@@ -1,0 +1,1 @@
+This section documents the usage of commonly used scripts and functions provided within MAGGIE. 
