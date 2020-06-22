@@ -15,7 +15,7 @@ hg18 \
 -o .
 
 #Run MAGGIE
-python maggie.py --vcf \
+python maggie_vcf_input.py \
 dsQTL.vcf \
 hg18 \
 --size 100 \
@@ -59,9 +59,9 @@ The range extended from variants to overlay with genomic annotations. The rule o
 Specify a folder to store output files, which include a summary file of annotations (`allAnnotation.txt`) and subsets of variants split into different categories, including intergenic (`variants_Intergenic.vcf`), intronic (`variants_intron.vcf`), and near TSS (`variants_TSS.vcf`). 
 
 # Step 3: Run MAGGIE
-Next, run maggie.py with the --vcf flag for VCF file.
+Next, run maggie_vcf_input.py for VCF file as the input format.
 ```bash
-python maggie.py --vcf \
+python maggie_vcf_input.py \
 dsQTL.vcf \
 hg18 \
 --size 100 \
@@ -69,8 +69,8 @@ hg18 \
 -o ./maggie_output/ \
 -p 8
 ```
-### `--vcf`
-Specify that the input file is in VCF. This format requires at least 6 columns to indicate chromosome (1st), position (2nd), variant ID (3rd), reference allele (4th), alternative allele (5th), and effect size (determined by `-e` flag). This format works best for summary data like QTLs and allele-specific sites.
+### `dsQTL.vcf`
+The input VCF file requires at least 6 columns to indicate chromosome (1st), position (2nd), variant ID (3rd), reference allele (4th), alternative allele (5th), and effect size (determined by `-e` flag). This format works best for summary data like QTLs and allele-specific sites.
 
 ### `hg18`
 Specify the reference genome. Again, for the histone modification QTLs mentioned before, replace it with `hg19`. As a default, the software will look for FASTA file for the specified genome in /path/to/maggie/data/genomes/. In this case, if "hg18.fa" does not exist, it will automatically download a FASTA file into /path/to/maggie/data/genomes/. If you have the genome file stored in a different path, you can directly specify /path/to/your/FASTA/file.fa. 
