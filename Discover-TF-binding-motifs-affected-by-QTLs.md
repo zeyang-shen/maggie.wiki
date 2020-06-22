@@ -42,10 +42,12 @@ hg18 \
 ```
 ### `hg18`
 Specify the genome coordinate that the positions in VCF are based on. Those DNase QTLs were identified using the hg18 genome. If you try other types of QTLs mentioned before, replace it with `hg19`. The software will look for GFF3 file for the specified genome in /path/to/maggie/data/genomes/. In this case, if "hg18.gff3" does not exist, it will automatically download a GFF3 file into /path/to/maggie/data/genomes/. If you have the annotation file stored in a different path, you can directly specify /path/to/your/FASTA/file.gff3. 
+
 ### `--overlap`
 The range extended from variants to overlay with genomic annotations. The rule of thumb is to make it the same as the size you would like to account for motifs in the next step (i.e., `--size` flag in the next step).
+
 ### `-o`
-Specify a folder to store output files, which include a summary file of annotations and subsets of variants split into different categories, including intergenic, intronic, and near TSS. 
+Specify a folder to store output files, which include a summary file of annotations (`allAnnotation.txt`) and subsets of variants split into different categories, including intergenic (`variants_Intergenic.vcf`), intronic (`variants_intron.vcf`), and near TSS (`variants_TSS.vcf`). 
 
 # Step 3: Run MAGGIE
 Next, run maggie.py with the --vcf flag for VCF file.
@@ -75,3 +77,6 @@ Output folder that stores several result files from MAGGIE.
 
 ### `-p`
 The number of processors to run MAGGIE in parallel for motifs. It is recommended to use multiple processors, which can greatly reduce computing time. Using 2 cores will take approximately half the time of running on a single core!
+
+# Output files
+
