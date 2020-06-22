@@ -79,4 +79,20 @@ Output folder that stores several result files from MAGGIE.
 The number of processors to run MAGGIE in parallel for motifs. It is recommended to use multiple processors, which can greatly reduce computing time. Using 2 cores will take approximately half the time of running on a single core!
 
 # Output files
+### `maggie_output.tsv` file
+It contains the summary statistics for all the motifs. Each line represents a motif. There are thirteen columns:
+* Column 1: motif ID obtained from the JASPAR-format motif file, the label right after">".
+* Column 2: motif description obtained from the motif file, the text separated by TAB from motif ID. 
+* Column 3, 4, 5: statistics from Wilcoxon signed-rank test at 5%, 50% (median), and 95% percentile. A confidence interval is computed based on 1,000 iterations of bootstrapping.
+* Column 6, 7, 8: p-values from Wilcoxon signed-rank test at 5%, 50% (median), and 95% percentile. 
+* Column 9, 10, 11: total number of samples with any mutations (change of motif score), positive mutations (increase in score), negative mutations (decrease in score) on a given motif.
+* Column 12, 13: median and mean motif score difference among all the samples with mutations
 
+### `maggie_output_merged.tsv` file
+The aggregated results from similar motifs based on a high correlation (Pearson > 0.6) of motif score differences. Each line represents a merged set of motifs. Statistics and p-values are averaged, while the count of mutated samples is done by taking the union. Column 1 of this file indicates the motifs with the naming rule as below: `{motif 1 description}${motif 1 ID}|{motif 2 description}${motif 2 ID}|...`.
+
+### `maggie_output_mergedSignificant.tsv` file
+Include a subset of `maggie_output_merged.tsv` file that are significant based on FDR < 0.05.
+
+### `mergedSignificant.html` file
+Visualize the significant merged lists of motifs in `maggie_output_mergedSignificant.tsv` file. See [an example here](https://github.com/zeyang-shen/maggie#example-outputs). It additionally displays motif logos and distributions of motif score differences, which are respectively stored in folder `logos/` and `distributions/` in the output.
