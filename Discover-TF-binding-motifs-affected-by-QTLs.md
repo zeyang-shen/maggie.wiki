@@ -7,12 +7,21 @@ Here is the total analysis. We will go through each step in the subsequent secti
 #Download relevant data
 wget http://homer.ucsd.edu/zeyang/maggie/QTL/dsQTL.vcf #QTLs
 
+#Split variants based on genomic regions
+python splitVariants.py \
+dsQTL.vcf \
+hg18 \
+--overlap 100 \
+-o .
+
 #Run MAGGIE
 python maggie.py --vcf \
-./data/QTL/DNase/dsQTL.vcf \
+dsQTL.vcf \
 hg18 \
--e 6 \
--o ./data/QTL/DNase/maggie_output/
+--size 100 \
+--effect 6 \
+-o ./maggie_output/ \
+-p 8
 ```
 
 # Step 1: Download the data
