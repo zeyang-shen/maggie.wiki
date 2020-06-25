@@ -23,7 +23,7 @@ motif_dict = score.load_motifs('./data/JASPAR2020_CORE_vertebrates_motifs/')
 ```
 Currently, this module only supports motif files in JASPAR format and requires separate files for different motifs with all the files stored in one folder. Go [here](https://github.com/zeyang-shen/maggie/tree/master/data/JASPAR2020_CORE_vertebrates_motifs) to take a look at the format of motif files. 
 
-# Run MAGGIE to test a specific motif
+# Run MAGGIE to test a specific motif while obtaining motif score differences
 This way gives you motif score differences for custom statistical testing.
 ```python
 name, ID, stats, pvals, score_diffs = score.test_one_motif(motif_dict['CTCF$MA0139.1'], pos_seq_dict, neg_seq_dict)
