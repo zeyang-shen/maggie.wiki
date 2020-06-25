@@ -1,7 +1,7 @@
 * [Home](https://github.com/zeyang-shen/maggie/wiki/Home)
 * [Tutorial](https://github.com/zeyang-shen/maggie/wiki/Tutorial)
   * [Discover TF binding motifs affected by QTLs](https://github.com/zeyang-shen/maggie/wiki/Discover-TF-binding-motifs-affected-by-QTLs)
-  * [Identify functional motifs from ChIP-/ATAC-/DNase-seq peaks]()
+  * [Identify functional motifs from ChIP-/ATAC-/DNase-seq peaks](https://github.com/zeyang-shen/maggie/wiki/Identify-functional-motifs-from-ChIP--ATAC--DNase-seq-peaks)
   * [Custom analysis with python package](https://github.com/zeyang-shen/maggie/wiki/Custom-analysis-with-python-package)
 * [Documentation](https://github.com/zeyang-shen/maggie/wiki/Documentation)
 * [FAQ](https://github.com/zeyang-shen/maggie/wiki/FAQ)
