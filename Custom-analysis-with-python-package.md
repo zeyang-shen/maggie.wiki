@@ -21,7 +21,7 @@ Positive and negative sequences are required to form pairs and have the same ord
 ```python
 motif_dict = score.load_motifs('./data/JASPAR2020_CORE_vertebrates_motifs/')
 ```
-Currently, this module only supports motif files in JASPAR format and requires separate files for different motifs with all the files stored in one folder. 
+Currently, this module only supports motif files in JASPAR format and requires separate files for different motifs with all the files stored in one folder. Go [here](https://github.com/zeyang-shen/maggie/tree/master/data/JASPAR2020_CORE_vertebrates_motifs) to take a look at the format of motif files. 
 
 # Run MAGGIE to test a specific motif
 This way gives you motif score differences for custom statistical testing.
