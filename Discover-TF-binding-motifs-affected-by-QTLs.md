@@ -104,4 +104,4 @@ The aggregated results from similar motifs based on a high correlation (Pearson 
 Include a subset of `maggie_output_merged.tsv` file that are significant based on FDR < 0.05.
 
 ### `mergedSignificant.html` file
-Visualize the significant merged lists of motifs in `maggie_output_mergedSignificant.tsv` file. See [an example here](https://github.com/zeyang-shen/maggie#example-outputs). It additionally displays motif logos and distributions of motif score differences, which are respectively stored in folder `logos/` and `distributions/` in the output.
+Visualize the significant merged lists of motifs in `maggie_output_mergedSignificant.tsv` file. See [an example here](https://github.com/zeyang-shen/maggie#example-output). It additionally displays motif logos and distributions of motif score differences, which are respectively stored in folder `logos/` and `distributions/` in the output.
