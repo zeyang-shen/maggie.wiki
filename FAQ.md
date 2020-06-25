@@ -22,7 +22,7 @@
 
 # Computation and algorithm
 * What is the **motif score** that MAGGIE uses for computation?
-> [PWM](https://en.wikipedia.org/wiki/Position_weight_matrix) score. By default, MAGGIE considers the best motif (i.e., the highest PWM score) of any input sample as the representative motif score to compute score differences and test statistically for mutation bias. 
+> [PWM](https://en.wikipedia.org/wiki/Position_weight_matrix) score. By default, MAGGIE considers the best motif (i.e., the highest PWM score) of an input sample as the representative motif score to compute score differences and test statistically for mutation bias. 
 
 * How much time/memory does it take to run MAGGIE?
 > It takes about 1.5 hours and 100MB RAM on a single core of my 2.8GHz Macbook Pro to run MAGGIE on 2,000 pairs of 200-bp input sequences using ~1,000 PWMs from 2020 JASPAR core vertebrates. The time and memory complexity are both linear in the size of samples (both the number and the length of sequences) and the number of motifs. The majority of the running time is spent on motif score computation. It is highly recommended to compute motif scores in parallel using `-p #core` flag.
