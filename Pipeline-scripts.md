@@ -1,4 +1,4 @@
-# FASTA input: maggie_fasta_input.py
+## FASTA input: maggie_fasta_input.py
 This script takes positive and negative sequences from FASTA files and conduct MAGGIE analysis. 
 ```bash
 python ./bin/maggie_fasta_input.py [posFile] [negFile] -o [directory]
@@ -18,7 +18,7 @@ python ./bin/maggie_fasta_input.py [posFile] [negFile] -o [directory]
 | --saveDiff       | Flag for saving motif score differences. This file can be large.                                                                       | False                                      |
 | --linear         | Change to linear model for analysis                                                                                                    | False                                      |
 
-# VCF input: maggie_vcf_input.py
+## VCF input: maggie_vcf_input.py
 This script takes a VCF file with allele and effect size information and conduct MAGGIE analysis. 
 ```bash
 python ./bin/maggie_vcf_input.py [vcfFile] [genome] -e [effect size column number] -o [directory]
@@ -41,7 +41,7 @@ python ./bin/maggie_vcf_input.py [vcfFile] [genome] -e [effect size column numbe
 | -T          | number of top motif scores to be used to compute for representative motif score                                                                                                             | 1                                                              |
 | --saveDiff  | Flag for saving motif score differences. This file can be large.                                                                                                                            | False                                                          |
 
-# Split variants: splitVariants.py
+## Split variants: splitVariants.py
 This script splits variants in a VCF file based on genomic annotations into different categories (near TSS, intergenic, intronic). 
 ```bash
 python ./bin/splitVariants.py [vcfFile] [genome] -o [directory]
@@ -53,7 +53,7 @@ python ./bin/splitVariants.py [vcfFile] [genome] -o [directory]
 | -o           | directory to store output files                          | ./maggie_output/                                               |
 | -L/--overlap | overlap size to count for annotation                     | 100                                                            |
 
-# Download data: download_genomic_data.py
+## Download data: download_genomic_data.py
 This script can be used to download the genomic data, including genome and annotations. Currently available genomes include hg19, hg38, mm10, hg18.  
 ```bash
 python ./bin/download_genomic_data.py [genome] -o [directory]
