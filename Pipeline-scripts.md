@@ -40,3 +40,15 @@ python ./bin/maggie_vcf_input.py [vcfFile] [genome] -e [effect size column numbe
 | -sCut       | cutoff for calling significance based on FDR values                                                                                                                                         | 0.05                                                           |
 | -T          | number of top motif scores to be used to compute for representative motif score                                                                                                             | 1                                                              |
 | --saveDiff  | Flag for saving motif score differences. This file can be large.                                                                                                                            | False                                                          |
+
+# Split variants: splitVariants.py
+This script splits variants in a VCF file based on genomic annotations into different categories (near TSS, intergenic, intronic). 
+```bash
+python ./bin/splitVariants.py [vcfFile] [genome] -o [directory]
+```
+| argument     | description                                              | default                                                        |
+|--------------|----------------------------------------------------------|----------------------------------------------------------------|
+| vcfFile      | VCF file that contains testing variants                  | required user input                                            |
+| genome       | reference genome; or specify a path to genome FASTA file | required user input (currently support hg19, hg38, mm10, hg18) |
+| -o           | directory to store output files                          | ./maggie_output/                                               |
+| -L/--overlap | overlap size to count for annotation                     | 100                                                            |
