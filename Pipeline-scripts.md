@@ -52,3 +52,10 @@ python ./bin/splitVariants.py [vcfFile] [genome] -o [directory]
 | genome       | reference genome; or specify a path to genome FASTA file | required user input (currently support hg19, hg38, mm10, hg18) |
 | -o           | directory to store output files                          | ./maggie_output/                                               |
 | -L/--overlap | overlap size to count for annotation                     | 100                                                            |
+
+# Download data: download_genomic_data.py
+This script can be used to download the genomic data, including genome and annotations. 
+```bash
+python ./bin/download_genomic_data.py [genome] -o [directory]
+```
+
