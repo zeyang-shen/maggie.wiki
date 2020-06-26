@@ -58,3 +58,9 @@ If you are interested in a more sophisticated selection of motifs to involve in 
 score_list, loc_list, strand_list = score.find_motif(motif_dict['CTCF$MA0139.1'], pos_seq_dict, top_site=1)
 ```
 If you set `top_site` here to larger than 1, this module will output a list of scores, positions, and strands for each sample (instead of an aggregated score as in `compute_scores` module) for your convenience of additional filtering. 
+
+# Detailed usage
+Look into the documentation of python modules for more information on parameter and usage. 
+```python
+help(score.compute_scores) #check the documentation of any module
+```
