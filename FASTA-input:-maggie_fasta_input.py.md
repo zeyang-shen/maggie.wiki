@@ -1,4 +1,5 @@
 # Usage
+This script takes positive and negative sequences from FASTA files and conduct full MAGGIE analysis. 
 ```bash
 python ./bin/maggie_fasta_input.py [posFile] [negFile] -o [directory]
 ```
