@@ -54,8 +54,12 @@ python ./bin/splitVariants.py [vcfFile] [genome] -o [directory]
 | -L/--overlap | overlap size to count for annotation                     | 100                                                            |
 
 # Download data: download_genomic_data.py
-This script can be used to download the genomic data, including genome and annotations. 
+This script can be used to download the genomic data, including genome and annotations. Currently available genomes include hg19, hg38, mm10, hg18.  
 ```bash
 python ./bin/download_genomic_data.py [genome] -o [directory]
 ```
-
+| argument | description                                            | default             |
+|----------|--------------------------------------------------------|---------------------|
+| genome   | genome to download: hg19, hg38, mm10, hg18             | required user input |
+| -o       | directory to store downloaded files                    | ./data/genomes/     |
+| --annot  | Flag for downloading annotation files at the same time | False               |
