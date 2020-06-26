@@ -6,4 +6,5 @@
     * [Compute motif score and score difference](https://github.com/zeyang-shen/maggie/wiki/Custom-analysis-with-python-package#another-way-to-obtain-motif-score-differences)
 * [Documentation](https://github.com/zeyang-shen/maggie/wiki/Documentation)
   * [FASTA input: maggie_fasta_input.py](https://github.com/zeyang-shen/maggie/wiki/FASTA-input:-maggie_fasta_input.py)
+  * [VCF input: maggie_vcf_input.py](https://github.com/zeyang-shen/maggie/wiki/VCF-input:-maggie_vcf_input.py)
 * [FAQ](https://github.com/zeyang-shen/maggie/wiki/FAQ)
