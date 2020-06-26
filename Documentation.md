@@ -1,1 +1,1 @@
-This section documents the usage of commonly used scripts and functions provided within MAGGIE. 
+This section documents the usage of [pipeline scripts](https://github.com/zeyang-shen/maggie/wiki/Pipeline-scripts) and python modules provided within MAGGIE. 
