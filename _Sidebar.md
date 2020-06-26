@@ -5,6 +5,6 @@
   * [Custom analysis with python package](https://github.com/zeyang-shen/maggie/wiki/Custom-analysis-with-python-package)
     * [Compute motif score and score difference](https://github.com/zeyang-shen/maggie/wiki/Custom-analysis-with-python-package#another-way-to-obtain-motif-score-differences)
 * [Documentation](https://github.com/zeyang-shen/maggie/wiki/Documentation)
-  * [FASTA input: maggie_fasta_input.py](https://github.com/zeyang-shen/maggie/wiki/FASTA-input:-maggie_fasta_input.py)
-  * [VCF input: maggie_vcf_input.py](https://github.com/zeyang-shen/maggie/wiki/VCF-input:-maggie_vcf_input.py)
+  * [FASTA input: maggie_fasta_input.py](https://github.com/zeyang-shen/maggie/wiki/Pipeline-scripts#fasta-input-maggie_fasta_inputpy)
+  * [VCF input: maggie_vcf_input.py](https://github.com/zeyang-shen/maggie/wiki/Pipeline-scripts#vcf-input-maggie_vcf_inputpy)
 * [FAQ](https://github.com/zeyang-shen/maggie/wiki/FAQ)
