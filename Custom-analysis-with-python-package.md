@@ -35,7 +35,7 @@ This module will output a list of 1,000 statistics and 1,000 p-values from the W
 This includes all the motif score differences of the input samples for the testing motif. By default, MAGGIE filters out zero differences and conducts statistical tests only on non-zero differences. These score differences are not automatically saved by using executable scripts since they could take up a lot of space depending on your sample size. 
 
 # Another way to obtain motif score differences
-We also provide modules to only compute motif scores. Thus, you can also obtain score differences by computing the motif scores of positive and negative sequences first. 
+We also provide modules to compute motif scores. After computing the motif scores of positive and negative sequences, you can obtain score differences by substracting motif scores in pairs. 
 ```python
 #compute scores for positive sequences
 pos_scores = score.compute_scores(motif_dict['CTCF$MA0139.1'], pos_seq_dict, top_site=1)
@@ -47,6 +47,9 @@ neg_scores = score.compute_scores(motif_dict['CTCF$MA0139.1'], neg_seq_dict, top
 import numpy as np
 score_diffs = np.array(pos_scores) - np.array(neg_scores)
 ```
+#### `score.compute_scores`
+This module will output a list of motif scores in the order of input sequences after being sorted by their sequence IDs. To assure the score difference is computed for the correct sequence pair, we suggest giving the same ID to the sequences of the same pair when you create the FASTA file. 
+
 #### `top_site`
 This indicates the number of top motifs to consider as representative for any input sample. The default (=1) is to consider the best motif, which is shown to well reflect the actual transcription factor binding activity (Figure 1C) and is considered most generalizable. If this parameter is set larger than 1, the output score will be the additive log-likelihood score: `log2(\sum{2**score})`.
 
