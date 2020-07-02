@@ -10,7 +10,7 @@
 
 # Input
 * What kinds of inputs does MAGGIE support now?
-> MAGGIE currently supports 1) VCF file where you have the information of variants and effect sizes of each variant on your epigenomic feature of interest, and 2) FASTA file where you clearly label your positive (associated with the epigenomic feature) and negative (not associated or associated with a lower level of the epigenomic feature) sequences and put them into two separate files. 
+> MAGGIE currently supports 1) VCF file where you have the information of variants and effect sizes of each variant on your epigenomic feature of interest, and 2) FASTA file where you clearly label your positive (associated with the epigenomic feature) and negative (not associated or associated with a lower level of the epigenomic feature) sequences and put them into two separate files. See documentation for [VCF file](https://github.com/zeyang-shen/maggie/wiki/Pipeline-scripts#vcf-input-maggie_vcf_inputpy) and [FASTA file](https://github.com/zeyang-shen/maggie/wiki/Pipeline-scripts#fasta-input-maggie_fasta_inputpy) as inputs, or real biological examples for [VCF](https://github.com/zeyang-shen/maggie/wiki/Discover-TF-binding-motifs-affected-by-QTLs) and [FASTA](https://github.com/zeyang-shen/maggie/wiki/Identify-functional-motifs-from-ChIP,-ATAC,-DNase-seq-peaks).
 
 * Why do I get the following error message? \
 `ERROR: unequal # sequences in input files! Make sure your inputs come as pairs`
