@@ -88,7 +88,7 @@ Output folder that stores several result files from MAGGIE.
 The number of processors to run MAGGIE in parallel for motifs. It is recommended to use multiple processors, which can greatly reduce computing time. Using 2 cores will take approximately half the time of running on a single core!
 
 # Output files
-Results will be organized in a folder specified by `-o` when running MAGGIE. An example can be found [here](https://github.com/zeyang-shen/maggie/tree/master/data/AlleleSpecificBinding/maggie_output). 
+Results will be organized in a folder specified by `-o` when running MAGGIE. An example can be found [here](https://github.com/zeyang-shen/maggie/tree/master/data/QTL/DNase/maggie_output). 
 ### `maggie_output.tsv` file
 It contains the summary statistics for all the motifs. Each line represents a motif. There are thirteen columns:
 * Column 1: motif ID obtained from the JASPAR-format motif file, the label right after">".
