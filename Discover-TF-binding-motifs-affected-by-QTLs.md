@@ -1,7 +1,7 @@
 # Overview
 This tutorial is about using [VCF](https://en.wikipedia.org/wiki/Variant_Call_Format) file as input to discover which motifs are associated with the variants provided in the file. In this example, we will replicate a piece of Figure 3C of our paper, in which we test the DNase QTLs from [Degner et al., 2012](https://www.nature.com/articles/nature10808) for chromatin accessibility in the lymphoblastoid cell line.
 
-Here is the total analysis. All the scripts used in this tutorial can be found in the [`bin/`](https://github.com/zeyang-shen/maggie/tree/master/bin) folder. We will go through each step in the subsequent sections.
+Here is the total analysis. All the scripts used in this tutorial can be found in the [**bin**](https://github.com/zeyang-shen/maggie/tree/master/bin) folder. We will go through each step in the subsequent sections.
 
 ```bash
 #Download relevant data
