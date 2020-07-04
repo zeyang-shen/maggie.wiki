@@ -21,14 +21,18 @@ bedtools intersect -a d1.bed -b query.bed -sorted -v >
 ```
 
 # Step 1: Obtain regions associated with the epigenomic feature of interest
-For this example, you can download C/EBPb binding sites identified from ChIP-seq data using [HOMER peak caller](http://homer.ucsd.edu/homer/ngs/peaks.html) and [IDR](https://github.com/nboley/idr) for reproducible peaks across duplicates.
+In this example, you can directly download C/EBPb binding sites identified from ChIP-seq data. These binding sites were reproducible regions across duplicates identified using [HOMER peak caller](http://homer.ucsd.edu/homer/ngs/peaks.html) and [IDR](https://github.com/nboley/idr). The IDR software will output reproducible regions in a BED file. For more information on how these regions were obtained, please refer to our [paper](https://doi.org/10.1101/2020.01.30.925917). 
 ```bash
-wget 
+#from C57BL/6J mouse
+wget http://homer.ucsd.edu/zeyang/maggie/mouse-macrophages-LDTF/CEBPB/C57Bl6_CEBPB_notx_idr.bed
+#from BALB/cJ mouse
+wget http://homer.ucsd.edu/zeyang/maggie/mouse-macrophages-LDTF/CEBPB/BALBC_CEBPB_notx_idr.bed
 ```
-The IDR software outputs regions in a BED file. For more information on how to obtain IDR regions, please refer to the original [paper](https://doi.org/10.1101/2020.01.30.925917). 
 
 # Step 2: Find the differential regions
-
+Here we use [bedtools](https://bedtools.readthedocs.io/en/latest/content/tools/intersect.html) to find the regions that are only identified in one strain and not in the other. 
 ```bash
-
+bedtools intersect -a BALBC_CEBPB_notx_idr.bed -b C57Bl6_CEBPB_notx_idr.bed -sorted -v > BALBC_CEBPB_notx_spec_C57Bl6.bed
+bedtools intersect -a C57Bl6_CEBPB_notx_idr.bed -b BALBC_CEBPB_notx_idr.bed -sorted -v > C57Bl6_CEBPB_notx_spec_BALBC.bed
 ```
+Using flag `-v` indicates
