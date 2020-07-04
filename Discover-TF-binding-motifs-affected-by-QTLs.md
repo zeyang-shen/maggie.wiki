@@ -56,7 +56,7 @@ Specify the genome coordinate that the positions in VCF are based on. Those DNas
 The range extended from variants to overlay with genomic annotations. The rule of thumb is to make it the same as the size you would like to account for motifs in the next step (i.e., `--size` flag in the next step).
 
 ### `-o`
-Specify a folder to store output files, which include a summary file of annotations (`allAnnotation.txt`) and subsets of variants split into different categories, including intergenic (`variants_Intergenic.vcf`), intronic (`variants_intron.vcf`), and near TSS (`variants_TSS.vcf`). 
+Specify a folder to store output files, which include a summary file of annotations (`allAnnotation.txt`) and subsets of variants split into different categories, including intergenic (`variants_Intergenic.vcf`), intronic (`variants_intron.vcf`), and near TSS (`variants_TSS.vcf`). Each one of these VCF files can be put into MAGGIE in **step 3**.
 
 # Step 3: Run MAGGIE
 Next, run maggie_vcf_input.py for VCF file as the input format.
