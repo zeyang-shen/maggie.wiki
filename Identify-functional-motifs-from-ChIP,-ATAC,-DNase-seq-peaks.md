@@ -1,5 +1,5 @@
 # Overview
-This tutorial includes step-by-step instructions on identifying functional motifs for differential sites from high-throughput sequencing data. The workflow described here can be applied to any type of sequencing data, including but not limited to ChIP-seq, ATAC-seq, and DNase-seq, depending on the biological question you would like to answer and the epigenomic feature you are studying (transcription factor binding, chromatin accessibility, histone modification, etc.). 
+This tutorial includes step-by-step instructions on identifying functional motifs for differential sites from high-throughput sequencing data. The workflow described here can be applied to any type of sequencing data, depending on the biological question you would like to answer and the epigenomic feature you are studying (transcription factor binding, chromatin accessibility, histone modification, etc.). 
 
 The following example is for C/EBPb binding sites identified from ChIP-seq experiments in different mouse strains. Here is the total analysis. We will go through each step in the subsequent sections.
 
@@ -30,9 +30,17 @@ wget http://homer.ucsd.edu/zeyang/maggie/mouse-macrophages-LDTF/CEBPB/BALBC_CEBP
 ```
 
 # Step 2: Find the differential regions
-Here we use [bedtools](https://bedtools.readthedocs.io/en/latest/content/tools/intersect.html) to find the regions that are only identified in one strain and not in the other. 
+We provide a script to find the regions that are only identified in one sample and not in the other. You may also use [bedtools intersect](https://bedtools.readthedocs.io/en/latest/content/tools/intersect.html) or [HOMER mergePeaks](http://homer.ucsd.edu/homer/ngs/mergePeaks.html) plus a little bit post-processing to achieve the similar goal. 
 ```bash
-bedtools intersect -a BALBC_CEBPB_notx_idr.bed -b C57Bl6_CEBPB_notx_idr.bed -sorted -v > BALBC_CEBPB_notx_spec_C57Bl6.bed
-bedtools intersect -a C57Bl6_CEBPB_notx_idr.bed -b BALBC_CEBPB_notx_idr.bed -sorted -v > C57Bl6_CEBPB_notx_spec_BALBC.bed
+python find_differential.py \
+-i1 BALBC_CEBPB_notx_idr.bed \
+-i2 C57Bl6_CEBPB_notx_idr.bed \
+-c 800 \
+--format peak \
+-o1 BALBC_CEBPB_notx_spec_C57Bl6.bed \
+-o2 BALBC_CEBPB_notx_spec_C57Bl6.bed
 ```
-Using flag `-v` indicates
+Here, we input a BED file of each strain and obtain a file in the format of [HOMER peak file](http://homer.ucsd.edu/homer/ngs/peaks.html) that includes the differential regions of both strains. This script also allows the output in a BED file, but to facilitate the sequence extraction in **step 3**, we need a HOMER peak file here. 
+
+# Step 3: Extract sequences from respective genomes
+Since two mouse strains
