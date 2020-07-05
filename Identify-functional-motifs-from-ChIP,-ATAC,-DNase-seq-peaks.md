@@ -38,9 +38,9 @@ python find_differential.py \
 -c 800 \
 --format peak \
 -o1 BALBC_CEBPB_notx_spec_C57Bl6.bed \
--o2 BALBC_CEBPB_notx_spec_C57Bl6.bed
+-o2 C57Bl6_CEBPB_notx_spec_BALBC.bed
 ```
-Here, we input a BED file of each strain and obtain a file in the format of [HOMER peak file](http://homer.ucsd.edu/homer/ngs/peaks.html) that includes the differential regions of both strains. This script also allows the output in a BED file, but to facilitate the sequence extraction in **step 3**, we need a HOMER peak file here. 
+Here, we input a BED file of each strain and obtain files in the format of [HOMER peak file](http://homer.ucsd.edu/homer/ngs/peaks.html) that includes the differential regions of both strains. This script also allows the output in a BED file, but to facilitate the sequence extraction in **step 3**, we need the format to be HOMER peak file. 
 
 # Step 3: Extract sequences from respective genomes
 Since two mouse strains
