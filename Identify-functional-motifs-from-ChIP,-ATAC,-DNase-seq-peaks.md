@@ -1,7 +1,7 @@
 # Overview
 This tutorial includes step-by-step instructions on identifying functional motifs for differential sites from high-throughput sequencing data. The workflow described here can be applied to any type of sequencing data, depending on the biological question you would like to answer and the epigenomic feature you are studying (transcription factor binding, chromatin accessibility, histone modification, etc.). 
 
-The following example replicates a piece of Figure 3B of our paper for C/EBPb binding sites identified from ChIP-seq experiments in macrophages of different mouse strains. Here is the total analysis. We will go through each step in the subsequent sections.
+The following example replicates a piece of Figure 3B of our paper for C/EBPb binding sites identified from ChIP-seq experiments in macrophages of different mouse strains. Here is the total analysis. The python scripts used in this tutorial can be found in the [**bin**](https://github.com/zeyang-shen/maggie/tree/master/bin) folder. We will go through each step in the subsequent sections.
 
 ```bash
 #Obtain or download C/EBPb binding sites
