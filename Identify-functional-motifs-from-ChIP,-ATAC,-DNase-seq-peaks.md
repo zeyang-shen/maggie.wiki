@@ -45,7 +45,7 @@ wget http://homer.ucsd.edu/zeyang/maggie/mouse-macrophages-LDTF/CEBPB/BALBC_CEBP
 ```
 
 # Step 2: Find the differential regions
-We provide a script to find the regions that are only identified in one sample and not in the other. You may also use [bedtools intersect](https://bedtools.readthedocs.io/en/latest/content/tools/intersect.html) or [HOMER mergePeaks](http://homer.ucsd.edu/homer/ngs/mergePeaks.html) plus a little bit post-processing to achieve the same goal. 
+We provide a script to find the regions that are only identified in one sample and not in the other. You may also use [bedtools intersect](https://bedtools.readthedocs.io/en/latest/content/tools/intersect.html) or [HOMER mergePeaks](http://homer.ucsd.edu/homer/ngs/mergePeaks.html) plus a little post-processing to achieve the same goal. _**Currently, the script can run very slowly for a large number of input regions. We recommend using one of the alternative tools above for this step. We will update our script soon for better performance!**_
 ```bash
 python find_differential.py \
 -i1 BALBC_CEBPB_notx_idr.bed \
